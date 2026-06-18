@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href = "/dogs"> Go to this page instead! </a>
+
+    <form method =  "POST" action="/"> 
+        <input name = "email" type="email" placeholder="Enter email"> 
+    </form>
+    <h1> HERE ARE NEW DOGS! ADD ONE! </h1>
+    <form action="/dogs" method="POST"> 
+        <label for="name"> NAME: </label>
+        <input 
+        type="text" 
+        id="name" 
+        name="name" 
+        required> 
+
+        <label for="breed"> BREED: </label>
+        <input 
+        type="text" 
+        id="breed" 
+        name="breed" 
+        required> 
+        <button type="submit"> ADD DOG </button>
+    </form>
+</body>
+</html>
